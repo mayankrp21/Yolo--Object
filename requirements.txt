@@ -1,0 +1,12 @@
+streamlit==1.31.0
+pdf2image==1.17.0
+PyMuPDF==1.23.22
+Pillow==10.2.0
+pandas==2.2.0
+tqdm==4.66.1
+torch==2.2.0
+opencv-python==4.9.0.80
+pytesseract==0.3.10
+huggingface-hub==0.20.3
+git+https://github.com/opendatalab/DocLayout-YOLO.git
+boto3
